@@ -1,0 +1,2 @@
+Welcome to the EvE-SmartCampus wiki!
+The Engineered Virtual Environment (EvE) is an intelligent Learning and Growth Management System (LGMS) designed for Child Students from underprivileged Minority Communities using hybrid teaching style optimized by an AI-based machine-augmentation framework that interacts with immersive conversational NLP using RPA of live-streaming data for real-time digital experiences.
